@@ -32,3 +32,17 @@ dict d = ${
 };
 d += $("foo", "bar");
 ```
+# 要素の削除
+## 配列型
+```
+array a = {"hoge", "fuga", "piyo"};
+a[1] = nil;
+```
+## 辞書型
+```
+dict d = ${
+  $("hoge", "piyo"),
+  $("foo", "bar")
+};
+d["hoge"] = nil;
+```
